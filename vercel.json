@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [{ "path": "/api/cron/send-quotes", "schedule": "0 1 * * *" }],
+  "functions": { "app/api/cron/send-quotes/route.ts": { "maxDuration": 60 } }
+}
